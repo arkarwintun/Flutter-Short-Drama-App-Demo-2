@@ -1,0 +1,33 @@
+[2026-12-03T01:21:39.714651][ShortDrama] App launch
+[2026-12-03T01:21:41.855163][ShortDrama] Loaded bundled catalog asset
+[2026-12-03T01:21:48.620340][Cache] Media cache clear attempted deletedFiles=3
+[2026-12-03T01:21:48.625743][NetworkTest] scenario=prepare event=cache_and_log_cleared
+[2026-12-03T01:21:51.295481][PlaybackSession] START session=8a17e190-630c-4840-88a0-20783892c9ab episode=ep1 url=https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+[2026-12-03T01:21:51.296809][PlaybackSession] HLS_LADDER episode=ep1 renditions=[240p:246440bps, 380p:460560bps, 480p:836280bps, 720p:2149280bps, 1080p:6221600bps]
+[2026-12-03T01:21:51.743661][Network] Connectivity changed online=true results=[ConnectivityResult.wifi, ConnectivityResult.vpn]
+[2026-12-03T01:22:01.410966][PlaybackSession] RENDITION session=8a17e190-630c-4840-88a0-20783892c9ab episode=ep1 size=1280x720 position=0:00:00.000000
+[2026-12-03T01:22:01.412913][PlaybackSession] FIRST_FRAME session=8a17e190-630c-4840-88a0-20783892c9ab episode=ep1 ttff=0:00:10.138853
+[2026-12-03T01:22:01.446385][PlaybackSession] TRACK session=8a17e190-630c-4840-88a0-20783892c9ab episode=ep1 selected=1280x720 bitrate=2149280 label=720p position=0:00:00.000000
+[2026-12-03T01:22:22.050647][PlaybackSession] TRACK session=8a17e190-630c-4840-88a0-20783892c9ab episode=ep1 selected=1920x1080 bitrate=6221600 label=1080p position=0:00:20.462000
+[2026-12-03T01:22:41.720885][PlaybackSession] PLAYHEAD_30S session=8a17e190-630c-4840-88a0-20783892c9ab position=0:00:30.696000 stallCount=0 totalStall=0:00:00.000000 elapsedFromFirstFrame=0:00:40.313243
+[2026-12-03T01:22:41.722361][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:00:30.696000
+[2026-12-03T01:22:42.187481][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:00:40.696000
+[2026-12-03T01:22:42.640371][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:00:50.696000
+[2026-12-03T01:22:43.037788][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:01:00.696000
+[2026-12-03T01:22:43.496955][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:01:10.696000
+[2026-12-03T01:22:43.903616][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:01:20.696000
+[2026-12-03T01:22:44.307407][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:01:30.696000
+[2026-12-03T01:22:44.712392][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:01:40.696000
+[2026-12-03T01:22:45.119308][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:01:50.696000
+[2026-12-03T01:22:45.576833][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:02:00.696000
+[2026-12-03T01:22:45.969008][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:02:10.696000
+[2026-12-03T01:22:46.371232][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:02:20.696000
+[2026-12-03T01:22:46.769095][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:02:30.696000
+[2026-12-03T01:22:47.169997][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:02:40.696000
+[2026-12-03T01:22:47.623308][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:02:50.696000
+[2026-12-03T01:22:48.019375][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:03:00.696000
+[2026-12-03T01:22:48.463749][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:03:10.696000
+[2026-12-03T01:22:48.869820][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:03:20.696000
+[2026-12-03T01:22:49.269746][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:03:30.696000
+[2026-12-03T01:22:49.670430][PlaybackSession] SEEK_USER session=8a17e190-630c-4840-88a0-20783892c9ab to=0:03:40.696000
+[2026-12-03T01:22:52.374536][PlaybackSession] TRACK session=8a17e190-630c-4840-88a0-20783892c9ab episode=ep1 selected=320x184 bitrate=246440 label=184p position=0:03:40.696000

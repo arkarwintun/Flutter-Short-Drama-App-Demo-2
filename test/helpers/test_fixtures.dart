@@ -1,0 +1,88 @@
+import 'package:orchard/features/catalog/domain/entities/series_catalog.dart';
+
+SeriesCatalog buildTestCatalog() {
+  return SeriesCatalog.fromJson({
+    'series': {
+      'id': 'midnight-orchard',
+      'title': 'Midnight Orchard',
+      'tagline': 'Four nights behind a locked gate.',
+      'synopsis': 'Test synopsis',
+      'genre': 'Mystery · Drama',
+      'posterUrl': 'https://example.com/poster.jpg',
+      'backdropUrl': 'https://example.com/backdrop.jpg',
+      'trailer': {
+        'id': 'trailer',
+        'title': 'Official Trailer',
+        'description': 'Trailer description',
+        'durationLabel': '0:07',
+        'isFree': true,
+        'mediaType': 'mp4',
+        'mediaUrl': 'https://example.com/trailer.mp4',
+        'posterUrl': 'https://example.com/trailer.jpg',
+      },
+      'episodes': [
+        {
+          'id': 'ep1',
+          'number': 1,
+          'title': 'First Bloom',
+          'description': 'Episode 1',
+          'durationLabel': '~10:00',
+          'isFree': true,
+          'mediaType': 'hls',
+          'isNetworkTestTarget': true,
+          'mediaUrl': 'https://example.com/ep1.m3u8',
+          'posterUrl': 'https://example.com/ep1.jpg',
+          'renditions': [
+            {
+              'name': '240p',
+              'bandwidthBps': 246440,
+              'resolution': '320x184',
+            },
+            {
+              'name': '720p',
+              'bandwidthBps': 2149280,
+              'resolution': '1280x720',
+            },
+          ],
+        },
+        {
+          'id': 'ep2',
+          'number': 2,
+          'title': 'Night Market',
+          'description': 'Episode 2',
+          'durationLabel': '0:52',
+          'isFree': true,
+          'mediaType': 'mp4',
+          'mediaUrl': 'https://example.com/ep2.mp4',
+          'posterUrl': 'https://example.com/ep2.jpg',
+        },
+        {
+          'id': 'ep3',
+          'number': 3,
+          'title': 'Locked Gate',
+          'description': 'Episode 3',
+          'durationLabel': '0:32',
+          'isFree': false,
+          'priceCents': 199,
+          'currency': 'USD',
+          'mediaType': 'mp4',
+          'mediaUrl': 'https://example.com/ep3.mp4',
+          'posterUrl': 'https://example.com/ep3.jpg',
+        },
+        {
+          'id': 'ep4',
+          'number': 4,
+          'title': 'Last Harvest',
+          'description': 'Episode 4',
+          'durationLabel': '~30:00',
+          'isFree': false,
+          'priceCents': 299,
+          'currency': 'USD',
+          'mediaType': 'hls',
+          'mediaUrl': 'https://example.com/ep4.m3u8',
+          'posterUrl': 'https://example.com/ep4.jpg',
+        },
+      ],
+    },
+  });
+}

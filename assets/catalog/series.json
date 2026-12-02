@@ -1,0 +1,108 @@
+{
+  "series": {
+    "id": "midnight-orchard",
+    "title": "Midnight Orchard",
+    "tagline": "Four nights behind a locked gate.",
+    "synopsis": "Family orchard. Night shifts. A harvest someone wants sealed away. Trailer and the first two episodes are free; unlock the rest to keep going.",
+    "genre": "Mystery · Drama",
+    "posterUrl": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1080&q=80",
+    "backdropUrl": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=1600&q=80",
+    "trailer": {
+      "id": "trailer",
+      "title": "Official Trailer",
+      "description": "Short preview.",
+      "durationLabel": "0:07",
+      "isFree": true,
+      "mediaType": "mp4",
+      "mediaUrl": "https://flutter.github.io/assets-for-api-docs/assets/videos/butterfly.mp4",
+      "posterUrl": "https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1080&q=80"
+    },
+    "episodes": [
+      {
+        "id": "ep1",
+        "number": 1,
+        "title": "First Bloom",
+        "description": "New moon over the orchard. Something starts moving that shouldn't.",
+        "durationLabel": "~10:00",
+        "isFree": true,
+        "mediaType": "hls",
+        "isNetworkTestTarget": true,
+        "mediaUrl": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8",
+        "posterUrl": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1080&q=80",
+        "renditions": [
+          {
+            "name": "240p",
+            "bandwidthBps": 246440,
+            "resolution": "320x184"
+          },
+          {
+            "name": "380p",
+            "bandwidthBps": 460560,
+            "resolution": "512x288"
+          },
+          {
+            "name": "480p",
+            "bandwidthBps": 836280,
+            "resolution": "848x480"
+          },
+          {
+            "name": "720p",
+            "bandwidthBps": 2149280,
+            "resolution": "1280x720"
+          },
+          {
+            "name": "1080p",
+            "bandwidthBps": 6221600,
+            "resolution": "1920x1080"
+          }
+        ]
+      },
+      {
+        "id": "ep2",
+        "number": 2,
+        "title": "Night Market",
+        "description": "A deal at the night market that locks them in.",
+        "durationLabel": "0:52",
+        "isFree": true,
+        "mediaType": "mp4",
+        "isNetworkTestTarget": false,
+        "mediaUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+        "posterUrl": "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=1080&q=80"
+      },
+      {
+        "id": "ep3",
+        "number": 3,
+        "title": "Locked Gate",
+        "description": "Gate's shut. Unlock to keep watching.",
+        "durationLabel": "0:32",
+        "isFree": false,
+        "priceCents": 199,
+        "currency": "USD",
+        "mediaType": "mp4",
+        "isNetworkTestTarget": false,
+        "mediaUrl": "https://media.w3.org/2010/05/bunny/trailer.mp4",
+        "posterUrl": "https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=1080&q=80"
+      },
+      {
+        "id": "ep4",
+        "number": 4,
+        "title": "Last Harvest",
+        "description": "Last night in the orchard. Someone walks away with the secret.",
+        "durationLabel": "~30:00",
+        "isFree": false,
+        "priceCents": 299,
+        "currency": "USD",
+        "mediaType": "hls",
+        "isNetworkTestTarget": false,
+        "mediaUrl": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8",
+        "posterUrl": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1080&q=80"
+      }
+    ]
+  },
+  "catalogUrl": "asset://assets/catalog/series.json",
+  "notes": {
+    "purchaseModel": "per_episode",
+    "hlsNetworkTestEpisodeId": "ep1",
+    "hlsRenditionTargets": "Low <= 350 kbps (246 kbps), High >= 1.2 Mbps (2.15 Mbps)"
+  }
+}

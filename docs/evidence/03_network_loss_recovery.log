@@ -1,0 +1,36 @@
+# Episode 1 network loss and recovery
+# Device: Xiaomi M2010J19SG, Android 12, adb serial 28953e61220
+# Tool: Reqable VPN to 192.168.111.153:9000, desktop rule "Test", host *, preset 3G
+# Cut: airplane mode at 00:05:08 (wifi dropped, VPN stayed up). Restored wifi+vpn at 00:06:03.
+# Session e40b0f29-77d2-4437-b31e-059a26265e9a
+# Stall position 0:00:38.353. Three auto retries failed while offline.
+# Manual Retry at 00:06:15. RESUME_FRAME 2.434s later at the same position (delta 0, inside one ~10s segment).
+# One stall logged at that position just after the seek.
+
+[2026-12-03T00:04:40.362662][ShortDrama] App launch
+[2026-12-03T00:04:42.527516][ShortDrama] Loaded bundled catalog asset
+[2026-12-03T00:04:49.842876][Cache] Media cache clear attempted deletedFiles=3
+[2026-12-03T00:04:49.852499][NetworkTest] scenario=prepare event=cache_and_log_cleared
+[2026-12-03T00:04:52.609321][PlaybackSession] START session=e40b0f29-77d2-4437-b31e-059a26265e9a episode=ep1 url=https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+[2026-12-03T00:04:52.610940][PlaybackSession] HLS_LADDER episode=ep1 renditions=[240p:246440bps, 380p:460560bps, 480p:836280bps, 720p:2149280bps, 1080p:6221600bps]
+[2026-12-03T00:04:53.098377][Network] Connectivity changed online=true results=[ConnectivityResult.wifi, ConnectivityResult.vpn]
+[2026-12-03T00:04:54.829717][PlaybackSession] FIRST_FRAME session=e40b0f29-77d2-4437-b31e-059a26265e9a episode=ep1 ttff=0:00:02.246023
+[2026-12-03T00:05:08.058956][Network] Connectivity changed online=true results=[ConnectivityResult.vpn]
+[2026-12-03T00:05:25.048824][PlaybackSession] PLAYHEAD_30S session=e40b0f29-77d2-4437-b31e-059a26265e9a position=0:00:30.059000 stallCount=0 totalStall=0:00:00.000000 elapsedFromFirstFrame=0:00:30.222808
+[2026-12-03T00:05:33.398056][PlaybackSession] AUTO_RETRY session=e40b0f29-77d2-4437-b31e-059a26265e9a attempt=1 at=0:00:38.353000
+[2026-12-03T00:05:34.321560][PlaybackSession] REOPEN session=e40b0f29-77d2-4437-b31e-059a26265e9a reason=auto_retry resumeAt=0:00:38.353000
+[2026-12-03T00:05:37.403723][PlaybackSession] OPEN_FAILED session=e40b0f29-77d2-4437-b31e-059a26265e9a episode=ep1 error=PlatformException(VideoError, Video player had error androidx.media3.exoplayer.ExoPlaybackException: Source error, null, null)
+[2026-12-03T00:05:37.409945][PlaybackSession] AUTO_RETRY session=e40b0f29-77d2-4437-b31e-059a26265e9a attempt=2 at=0:00:38.353000
+[2026-12-03T00:05:38.306947][PlaybackSession] REOPEN session=e40b0f29-77d2-4437-b31e-059a26265e9a reason=auto_retry resumeAt=0:00:38.353000
+[2026-12-03T00:05:41.362423][PlaybackSession] OPEN_FAILED session=e40b0f29-77d2-4437-b31e-059a26265e9a episode=ep1 error=PlatformException(VideoError, Video player had error androidx.media3.exoplayer.ExoPlaybackException: Source error, null, null)
+[2026-12-03T00:05:41.364983][PlaybackSession] AUTO_RETRY session=e40b0f29-77d2-4437-b31e-059a26265e9a attempt=3 at=0:00:38.353000
+[2026-12-03T00:05:42.266085][PlaybackSession] REOPEN session=e40b0f29-77d2-4437-b31e-059a26265e9a reason=auto_retry resumeAt=0:00:38.353000
+[2026-12-03T00:05:45.333151][PlaybackSession] OPEN_FAILED session=e40b0f29-77d2-4437-b31e-059a26265e9a episode=ep1 error=PlatformException(VideoError, Video player had error androidx.media3.exoplayer.ExoPlaybackException: Source error, null, null)
+[2026-12-03T00:05:45.337100][PlaybackSession] AUTO_RETRY_EXHAUSTED session=e40b0f29-77d2-4437-b31e-059a26265e9a episode=ep1
+[2026-12-03T00:05:45.341306][PlaybackSession] FATAL episode=ep1 error=PlatformException(VideoError, Video player had error androidx.media3.exoplayer.ExoPlaybackException: Source error, null, null)
+[2026-12-03T00:06:03.731357][Network] Connectivity changed online=true results=[ConnectivityResult.wifi, ConnectivityResult.vpn]
+[2026-12-03T00:06:15.344787][PlaybackSession] REOPEN session=e40b0f29-77d2-4437-b31e-059a26265e9a reason=manual_retry resumeAt=0:00:38.353000
+[2026-12-03T00:06:15.350988][PlaybackSession] MANUAL_RETRY session=e40b0f29-77d2-4437-b31e-059a26265e9a episode=ep1 at=0:00:38.353000
+[2026-12-03T00:06:17.777279][PlaybackSession] SEEK_RESUME session=e40b0f29-77d2-4437-b31e-059a26265e9a to=0:00:38.353000
+[2026-12-03T00:06:17.781423][PlaybackSession] RESUME_FRAME session=e40b0f29-77d2-4437-b31e-059a26265e9a resumeLatency=0:00:02.434032 position=0:00:38.353000
+[2026-12-03T00:06:18.982321][PlaybackSession] STALL_DETECTED session=e40b0f29-77d2-4437-b31e-059a26265e9a count=1 position=0:00:38.353000

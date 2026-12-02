@@ -1,0 +1,17 @@
+# Episode 1 cold start
+# Device: Xiaomi M2010J19SG, Android 12, adb serial 28953e61220
+# Tool: Reqable VPN to 192.168.111.153:9000, desktop throttle rule "Test", host *, preset 3G
+# 3G preset (Reqable): downlink up to 330 kbps, uplink up to 780 kbps, latency 400 ms, loss 0%
+# Cache reset from Home menu immediately before open
+# Session dc4f17c1-9712-4a40-952d-faa019879551
+# TTFF 2.780s. Playhead 00:30.035. stallCount 0. totalStall 0.
+
+[2026-12-02T23:47:22.307962][ShortDrama] App launch
+[2026-12-02T23:47:24.558917][ShortDrama] Loaded bundled catalog asset
+[2026-12-02T23:47:31.843049][Cache] Media cache clear attempted deletedFiles=3
+[2026-12-02T23:47:31.878381][NetworkTest] scenario=prepare event=cache_and_log_cleared
+[2026-12-02T23:47:34.579530][PlaybackSession] START session=dc4f17c1-9712-4a40-952d-faa019879551 episode=ep1 url=https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+[2026-12-02T23:47:34.581220][PlaybackSession] HLS_LADDER episode=ep1 renditions=[240p:246440bps, 380p:460560bps, 480p:836280bps, 720p:2149280bps, 1080p:6221600bps]
+[2026-12-02T23:47:35.104198][Network] Connectivity changed online=true results=[ConnectivityResult.wifi, ConnectivityResult.vpn]
+[2026-12-02T23:47:37.337872][PlaybackSession] FIRST_FRAME session=dc4f17c1-9712-4a40-952d-faa019879551 episode=ep1 ttff=0:00:02.780306
+[2026-12-02T23:48:07.557737][PlaybackSession] PLAYHEAD_30S session=dc4f17c1-9712-4a40-952d-faa019879551 position=0:00:30.035000 stallCount=0 totalStall=0:00:00.000000 elapsedFromFirstFrame=0:00:30.223676
